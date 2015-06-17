@@ -9,10 +9,10 @@ In this project I have used two Data sets i.e.
 2. Socioeconomic indicator in Chicago
 ***
 ####### Formula Used:
-Correlation between sets of data is a measure of how well they are related. The most common measure of correlation in stats is the > Pearson Correlation. 
+Correlation between sets of data is a measure of how well they are related. The most common measure of correlation in stats is the Pearson Correlation. 
 ***
 ####### How to use it:
-To use this project user need to create a clone of the repository Hw2_chicago_data_challenge on their 
+To use this project user need to create a clone of the repository [HW2_Chicago_Data_challenge](https://github.com/pagarwal25/HW2_chicago_data_challenge) on their 
 local machine and then import the project in IDE to check the contributions of mentioned factors in
 teen birth.
 ***
