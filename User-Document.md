@@ -22,23 +22,23 @@ teen birth.
 * High correlation: .5 to 1.0 or -0.5 to 1.0 
 * Medium correlation: .3 to .5 or -0.3 to .5
 * Low correlation: .1 to .3 or -0.1 to -0.3
+
 ***
 #######Usage Note:
 Upon execution the program will ask you to provide input depending on the which particular data user wants to see.
-depending upon the selected choice it will again prompt the user to check other details 
-Use can do the following:
-*select to display Socio Economic Indicator Data 
-Result
+depending upon the selected choice it will again prompt the user to check other details.
 
-:
+User can do the following:
+
+select to display Socio Economic Indicator Data 
+Result
 List displaying Area Number, Area Name, Adults Without Diploma and Household Below Poverty Line.
 
-*select to display Teen Birth Rate Data
+select to display Teen Birth Rate Data
 Result
-***
 List displaying Area Number, Area Name, Year:Birth Rate for the year 1999,2000,2001, and 2002 and also Average Birth Rate
 
-*select to display the Correlation Coefficient
+select to display the Correlation Coefficient
 Result
 ***
 Correlation coefficient between Poverty and Birth Rate.
