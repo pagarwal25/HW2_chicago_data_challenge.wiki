@@ -9,7 +9,7 @@ In this project I have used two Data sets i.e.
 2. Socioeconomic indicator in Chicago
 ***
 ####### Formula Used:
-Correlation between sets of data is a measure of how well they are related. The most common measure of correlation in stats is the **Pearson Correlation**. 
+Correlation between sets of data is a measure of how well they are related. The most common measure of correlation in stats is the > Pearson Correlation. 
 ***
 ####### How to use it:
 To use this project user need to create a clone of the repository Hw2_chicago_data_challenge on their 
@@ -30,14 +30,14 @@ depending upon the selected choice it will again prompt the user to check other 
 User can do the following:   
 
 select to display Socio Economic Indicator Data    
-Result   
+Result:     
 List displaying Area Number, Area Name, Adults Without Diploma and Household Below Poverty Line.   
 
 select to display Teen Birth Rate Data   
-Result
+Result:   
 List displaying Area Number, Area Name, Year:Birth Rate for the year 1999,2000,2001, and 2002 and also Average Birth Rate   
 
 select to display the Correlation Coefficient   
-Result     
+Result:        
 Correlation coefficient between Poverty and Birth Rate.   
 Correlation coefficient between education and Birth Rate.   
